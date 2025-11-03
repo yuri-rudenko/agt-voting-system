@@ -1,0 +1,4 @@
+Your task is to review docs/agent-logs/design-initial.log file. It will contain full code for the project.
+TASK: Your goal is to review each file mentioned in docs/agent-logs/design-initial.log, rework them if needed, obtaining full context about the project. If one file's change must change the other change both, if needed. You are allowed to apply any changes to the files to make code better.
+POSSIBLE IMPORVMENTS (TO CHECK): Code errors, Code style issues, Types, API Integration, Testing, Usage of libraries, Overall design, OOP principles, PATHS, FE Design issues ect.
+RESULT: Save result into docs/agent-logs/design-review.log file. It should include full log with all possible issues found, and how they were fixed, as well as all the original files from design-initial, which were not fixed too. IT SHOULD CONTAIN FULL PROJECT FILES, ready to implement, with their folders, names, and everything user will possibly need to implement them in short time.

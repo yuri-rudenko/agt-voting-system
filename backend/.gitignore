@@ -1,0 +1,52 @@
+# --- Python / FastAPI standard ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# --- Virtual environments ---
+venv/
+ENV/
+env/
+.venv/
+.ENV/
+
+# --- IDEs and editors ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# --- Logs and caches ---
+*.log
+*.out
+*.err
+*.tmp
+.cache/
+pytest_cache/
+coverage/
+
+# --- Environment & config files ---
+.env
+*.sqlite3
+*.db
+
+# --- Bytecode or temp files ---
+*.bak
+*.tmp
+*.old
+Thumbs.db
+
+# --- Test reports ---
+htmlcov/
+.coverage
+nosetests.xml
+coverage.xml
+
+# --- OS-generated ---
+desktop.ini
