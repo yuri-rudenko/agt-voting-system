@@ -1,0 +1,2 @@
+export { VotingForm } from './VotingForm'
+

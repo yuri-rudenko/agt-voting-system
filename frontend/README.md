@@ -1,3 +1,63 @@
+# Frontend Application - America's Got Talent Voting System
+
+## Overview
+Next.js 14+ frontend application with TypeScript, Material-UI, and TailwindCSS for voting interface.
+
+## Setup
+
+### Prerequisites
+- Node.js 18+
+- npm or yarn
+
+### Installation
+
+1. Install dependencies:
+```bash
+npm install
+```
+
+2. Create `.env.local` file:
+```env
+NEXT_PUBLIC_API_URL=http://localhost:8000
+```
+
+3. Run development server:
+```bash
+npm run dev
+```
+
+Application will be available at http://localhost:3000
+
+## Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run start` - Start production server
+- `npm run lint` - Run ESLint
+- `npm test` - Run tests
+- `npm run test:watch` - Run tests in watch mode
+- `npm run test:coverage` - Run tests with coverage report
+
+## Project Structure
+
+- `src/app/` - Next.js App Router pages and layouts
+- `src/components/` - React components
+- `src/services/` - API service layer
+- `src/hooks/` - Custom React hooks
+- `src/types/` - TypeScript type definitions
+- `src/utils/` - Utility functions
+- `src/theme/` - Material-UI theme configuration
+- `tests/` - Test files
+
+## Technology Stack
+
+- Next.js 14+ (App Router)
+- TypeScript
+- Material-UI (MUI)
+- Emotion (CSS-in-JS)
+- TailwindCSS
+- Axios
+- Jest & React Testing Library
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
